@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+html{
+    font-size: 52.5%;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+header{
+    position: relative;
+    height: 35vh;
+    border-bottom: 7px white solid;
+}
+h1{
+    padding-top: 3rem;
+}
+main{
+    height: 65vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+textarea{
+    height: 80px;
+    width: 150px;
+    resize: none;
+    border: white 1px solid;
+    background: black;
+    margin-bottom: 2rem;
+    color: white;
+    text-align: center;
+    font-size: 5rem;
+}
+button{
+    width: 85px;
+    height: 30px;
+    justify-content: center;
+    font-size: 2rem;
+}
+h1{
+    font-size: 4rem;
+    text-align: center;
+    letter-spacing: .6rem;
+    position: absolute;
+    width: 100%;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    width: 52rem;
+    align-items: center;
+}
+.right{
+    width: 52rem;
+    font-size: 2rem;
+}
+.between{
+    float: right;
+    font-size: 2rem;
+}
+.btn{
+    display: flex;
+    font-size: 2rem;
+}
+.number{
+    font-size: 7rem;
+    position: relative;
+    top: 80%;
+    color: black;
+    background: fixed white;
+    margin-left: 48%;
+    margin-right: 48%;
+}
+.message{
+    float: right;
+    display: flex;
+    flex-direction: column;
+    font-size: 4rem;
+    letter-spacing: 1rem;
+    margin-bottom: 10%;
+}
+.label-score{
+    padding-left: 4rem;
+}
+.label-highscore{
+    margin-bottom: 50%;
+}
